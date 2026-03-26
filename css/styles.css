@@ -1,0 +1,490 @@
+@font-face{
+    font-family: "j";
+    src: url(fonts.css/.css) format(truetype);
+}
+
+/*Los selectores estan clasificados por elemento que puede ser un conjunto de lista en la que no se usa ningun simbolo, por clase,
+que modifica un conjuno de elementos para un mismo estilo y se usa un puntito y por id se usa el simbolo # para darle estilo a un unico elemento de toda la pagina */
+#logo {
+    text-align: left;
+    font-family:sans-serif;
+    font-size: 30px; /* font size indica el tamaño de la letra*/
+    font: weight 800px; /* font weight indica el grosor*/
+    letter-spacing: 10px;
+}
+.logo {
+    background: rgb(244, 190, 136);
+}
+
+/*Estilos generales del menu de pagina*/
+.navbar ul { 
+    font-family: sans-serif;
+    justify-content: center;
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+
+.navbar a {
+    text-decoration: none; /*Quita el subrayado por defecto a los enlaces*/
+    color: #3e3c3c;
+    font-weight: bold;
+    padding-bottom: 5px; /*Espacio entre el texto y la linea*/
+}
+
+/* efecto de La linea para el elemento seleccionado o al pasar el mouse*/
+.navbar a.active, .navbar a:hover {
+    border-bottom: 3px solid #ffbc0d;
+    color: #000;
+}
+
+a {
+    font-size: 20px;
+    color: rgb(180, 99, 6);
+    text-align: center; /*text align nos permite alinear el texto*/
+    text-decoration: none;/*text decoration nos permite usar o quitar el delinieado de la letra o de un hipervinculo*/
+    letter-spacing: 1px; /*letter spacing crea separacion entre letras*/
+}
+/*El line height nos permite crear la distancia del entrelineado de letras*/
+p {
+    margin: 20px;
+    text-align: justify;
+    line-height: 2;
+    font-family: sans-serif;/*font family indica el tipo de letras*/
+}
+
+h1,h2,h3,h4{
+    letter-spacing: 2px;
+    font-family: sans-serif;
+}
+
+.contenedor-titulo {
+    text-align: center;
+    font-family: sans-serif;
+    padding: 40px 20px;
+}
+
+/*Configuracion general seccion pizza*/
+.pizzas{
+    text-align: center;
+    padding: 50px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+/*titulo de pizza*/
+.title{
+    text-align: center;
+    font-weight: 900;
+    color: #292929;
+    margin-bottom: 20px;
+    text-transform: none;
+}
+
+/*agrupa las imagenes de pizza*/
+.contenedor-pizzas{
+    display: flex;
+    flex-wrap: wrap;/*permite que las imagenes bajen a la siguiente fila*/
+    justify-content: center;/*centra los elementos*/
+    gap: 20px; /*espacio entre cada imagen*/
+}
+
+.producto-pizzas img {
+    transition: transform 0.3s ease;
+}
+
+.producto-pizzas img:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+/*Manejo de la imagen*/
+.image-wrapper{
+    margin: 20px 0;
+}
+
+.h{
+    text-align: center  ;
+}
+
+/*Configuracion general seccion complementos*/
+.complementos {
+    text-align: center;
+    padding: 50px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/*titulo de complementos*/
+.title{
+    font-weight: 900;
+    color: #292929;
+    margin-bottom: 20px;
+    text-transform: none;
+}
+
+/*agrupa las imagenes*/
+.contenedor-complementos{
+    display: flex;
+    flex-wrap: wrap;/*permite que las imagenes bajen a la siguiente fila*/
+    justify-content: center;/*centra los elementos*/
+    gap: 20px; /*espacio entre cada imagen*/
+}
+
+.producto-complemento img {
+    transition: transform 0.3s ease;
+}
+
+.producto-complemento img:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+
+.item{
+    text-align: center;
+    width: 200px; /*tamaño fijo para cada imagen*/
+}
+
+.item img{
+    width: 100%; /*la imagen ocupa toto el ancho de su contenedor*/
+    height: auto;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+/*Manejo de la imagen*/
+.image-wrapper{
+    margin: 20px 0;
+}
+
+/*Estilo de tarjetas  del menu de hamburguesas, pizzas y complementos*/
+.menu-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.menu-item{
+    background-color: white;
+    border-radius: 15px; /*bordes redondeados*/
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    transition: 0.3s ease; /*efecto suave al pasar el raton*/
+    cursor: pointer;
+    }
+    
+.menu-item:hover{
+    transform: translateY(-10px);/*La trajeta sube ligeramente*/
+    
+}
+
+.menu-item img{
+    width: 200px;/*ancho deseado*/
+    height: 200px;/*alto deseado ( debe ser igual para todas)*/
+    border-radius: 10px;
+}
+
+.menu-item p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+
+/*Boton para Obtener el producto*/
+.btn-pedir{
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bolder;
+    transition: background 0.3s;
+}
+/*Color del boton*/
+.btn-pedir:hover{
+    background-color: #d35400;
+}
+
+/*banner de las imagenes de comida*/
+.banner-comida {
+    display: flex;
+    justify-content: space-around; /*distribuye las imagenes equitativamente*/
+    align-items: center;
+    padding: 20px 0;
+    overflow: hidden; /*Evita el scroll horizontal si hay muchas imagenes*/
+}
+
+.banner-comida img {
+    width: 100px;
+    height: auto;
+}
+
+/*titulo formulario*/
+.form-container{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+/*el background indicando el color de fondo del formulario*/
+.formulario {
+    background: rgb(237, 140, 80);
+    padding: 30px 34%;
+    font-family: sans-serif;
+}
+/*indicamos el espacio y color de los input*/
+.formulario_input { 
+    padding: 10px 10px;
+    width: 90%;
+    background: rgb(247, 190, 110);
+    margin: 10px;
+    border-radius: 4px;
+    font-family: sans-serif;
+}
+
+.formulario_mensaje {
+    padding: 10px;
+}
+
+/*Indicamos con el letter-spacing la separacion de las letran al boton de envio del formulario*/
+.formulario_submit {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: rgb(246, 236, 214);
+    width: 40%;
+}
+
+.formulario_reset{
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: rgb(246, 236, 214);
+    width: 32%;
+}
+
+/*Direccion de la empresa*/
+
+
+/* Contenedor del mapa */
+.contenedor-mapa {
+    width: 100%;
+    overflow: hidden;
+}
+
+/*Redes sociales*/
+.contenedor-redes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 50px;
+}
+
+.contenedor-redes a {
+    font-size: 20px;
+    transition: all ease 300ms;
+}
+
+.facebook{
+    color: blue ;
+}
+
+.instagram{
+    color: rgb(200, 66, 164);
+}
+
+.tiktok{
+    color: rgb(10, 10, 118);
+}
+
+/*Efecto en los iconos  de redes sociales al pasar el mouse*/
+.contenedor-redes a:hover{
+    transform: scale(1.2);
+}
+
+/*linea separadora para el pie de pagina*/
+.separador-line{
+    border-top: 1px solid #c6c0c0; /* crea una linea grosor estilo y un ncolor gris*/
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+/*Tarjta informativa*/
+.stats-container{
+    display: flex; /*alinea las tarjetas en fila*/
+    justify-content: center;/*centra horizontalmente*/
+    gap: 30px; /*espacio entre tarjetas*/
+    padding: 40px;
+    font-family: sans-serif;
+    text-align: center;
+    width: 100%;
+    overflow: auto;
+    flex-wrap: wrap; 
+}
+
+/*forma de la tarjeta*/
+.stat-card{
+    flex: 1;
+    max-width: 300px;
+    padding: 10px 10px;
+    border-radius: 8px; /*bordes redondeados*/
+    color: white;
+}
+
+/*colores especificos de cada tarjeta*/
+.green{ background-color: #004d30;}
+.yellow{ background-color: #ffbc0d;}
+.dark-green{ background-color: #13412f;}
+.yellow{ background-color: #ffbc0d;}
+
+/*estilo de letra*/
+.stat-card h3{
+    font-size: 2.5rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+.stat-card p{
+    color: #ffbc0d;
+    color: #080c0b;
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.stat-card span{
+    text-align: center;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 10px;
+}
+
+/*Calicanto Noticias Contenedor principal*/
+.new-container{
+    display: flex; /*activa el modo flexible*/
+    flex-direction:row ; /*Alinea los elementos en fila por defecto*/
+    justify-content: center; /*Centra las imagenes de forma horizontal*/
+    gap: 20px; /*espacio entre tarjetas*/
+    flex-wrap: wrap; /*Permiten adaptarse a la pantalla de un movil*/
+    padding: 20px;
+}
+
+/*Estilo de cada tarjeta*/
+.new-card{
+    flex: 1 1 300px; /*se adapta a la pantalla con una base de 300px*/
+    max-width: 350px;
+    border-radius: 8px;
+    overflow: hidden; /*evita el desbordamiento del conteniodo en la pantalla*/
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);/*Sombra Suave*/
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.new-card:hover{
+    transform: translateY(-5px); /*Efecto sutil al pasar el mouse*/
+}
+
+/*Estilo de la imagen*/
+.new-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;/*Ajusta la imagen sin desbordarla*/
+    object-position: center;
+    display: block; /*Quita espacios residuales debajo de la imagen*/
+
+}
+
+/*Estilo del contenido*/
+.card-content{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+    gap:10px; /*Espacio uniforme entre titulo, texto y boton*/
+}
+
+
+/*Boton leer mas*/
+.btn-more{
+    background-color: #ffbc0d;
+    color: #000;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    align-self: center;
+    margin-top:auto ;
+    transition: backgound 0.3s;
+}
+
+.btn-more:hover{
+    background-color: #e5a900;
+}
+
+/*historoa y noticia*/
+.info-calicanto{
+    max-width: 800px;
+    background: white;
+    margin: auto;
+}
+
+/*Bloque Amarillo de titulo*/
+.banner-title{
+    margin-top: 80px;
+    background-color: #e8a200;
+    padding: 2px 40px;
+}
+
+.banner-title h2{
+    margin: 0;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/*contenedor del texto*/
+.content h3{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.content p{ 
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #555;
+}
+
+/*Barra Legal Inferior*/
+.site-footer{
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 12px;
+}
+
+.aviso-legal a{
+    font-size: 15px;
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+}
